@@ -181,7 +181,7 @@ https://github.com/user-attachments/assets/84e194e9-e3c3-49be-87e8-4c62dd818926
 | [JessieJiang2021](https://github.com/IntensiveCoLearning/Narrative-Reading/blob/main/JessieJiang2021.md) | ⭕️ | ⭕️ | ❌ | | | | | | | | | | | | | | | | | | |
 | [Warmicy](https://github.com/IntensiveCoLearning/Narrative-Reading/blob/main/Warmicy.md) | ⭕️ | ⭕️ | ❌ | | | | | | | | | | | | | | | | | | |
 | [punkcanyang](https://github.com/IntensiveCoLearning/Narrative-Reading/blob/main/punkcanyang.md) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⭕️ | ✅ | ✅ | ✅ | ✅ | ⭕️ | ⭕️ | ⭕️ | ❌ | | | | | | |
-| [SwiftEvo](https://github.com/IntensiveCoLearning/Narrative-Reading/blob/main/SwiftEvo.md) | ✅ | ✅ | ✅ | ✅ | ✅ | ⭕️ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⭕️ |
+| [SwiftEvo](https://github.com/IntensiveCoLearning/Narrative-Reading/blob/main/SwiftEvo.md) | ✅ | ✅ | ✅ | ✅ | ✅ |   | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⭕️ |
 | [yulai-123](https://github.com/IntensiveCoLearning/Narrative-Reading/blob/main/yulai-123.md) | ✅ | ⭕️ | ⭕️ | ❌ | | | | | | | | | | | | | | | | | |
 | [MRzzz-cyber](https://github.com/IntensiveCoLearning/Narrative-Reading/blob/main/MRzzz-cyber.md) | ✅ | ⭕️ | ⭕️ | ❌ | | | | | | | | | | | | | | | | | |
 | [hBigFei](https://github.com/IntensiveCoLearning/Narrative-Reading/blob/main/hBigFei.md) | ✅ | ✅ | ⭕️ | ⭕️ | ❌ | | | | | | | | | | | | | | | | |
@@ -195,7 +195,7 @@ https://github.com/user-attachments/assets/84e194e9-e3c3-49be-87e8-4c62dd818926
 | [taoranzhishang](https://github.com/IntensiveCoLearning/Narrative-Reading/blob/main/taoranzhishang.md) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [zhangtaotaoBTC](https://github.com/IntensiveCoLearning/Narrative-Reading/blob/main/zhangtaotaoBTC.md) | ✅ | ⭕️ | ⭕️ | ❌ | | | | | | | | | | | | | | | | | |
 | [bububut](https://github.com/IntensiveCoLearning/Narrative-Reading/blob/main/bububut.md) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| [Chloezhu010](https://github.com/IntensiveCoLearning/Narrative-Reading/blob/main/Chloezhu010.md) | ✅ | ⭕️ | ✅ | ✅ | ✅ | ⭕️ | ⭕️ | ❌ | | | | | | | | | | | | | |
+| [Chloezhu010](https://github.com/IntensiveCoLearning/Narrative-Reading/blob/main/Chloezhu010.md) | ✅ | ⭕️ | ✅ | ✅ | ✅ |   | ⭕️ | ⭕️ | ❌ | | | | | | | | | | | | |
 | [ztm0929](https://github.com/IntensiveCoLearning/Narrative-Reading/blob/main/ztm0929.md) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⭕️ | ✅ | ✅ | ✅ | ⭕️ | ✅ | ✅ | ✅ | ✅ | ✅ | ⭕️ | ✅ | ✅ | ✅ | ✅ |
 | [luffythink](https://github.com/IntensiveCoLearning/Narrative-Reading/blob/main/luffythink.md) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [Nourbit](https://github.com/IntensiveCoLearning/Narrative-Reading/blob/main/Nourbit.md) | ✅ | ⭕️ | ✅ | ✅ | ⭕️ |   | ⭕️ | ⭕️ | ❌ | | | | | | | | | | | | |
@@ -213,6 +213,7 @@ https://github.com/user-attachments/assets/84e194e9-e3c3-49be-87e8-4c62dd818926
 | [lulleeeeee](https://github.com/IntensiveCoLearning/Narrative-Reading/blob/main/lulleeeeee.md) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | [lilian79511](https://github.com/IntensiveCoLearning/Narrative-Reading/blob/main/lilian79511.md) | ✅ | ✅ | ✅ | ⭕️ | ✅ | ✅ | ✅ | ✅ | ⭕️ | ✅ | ✅ | ✅ | ⭕️ | ⭕️ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 <!-- END_COMMIT_TABLE -->
+
 
 
 
